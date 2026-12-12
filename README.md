@@ -6,7 +6,7 @@
 
 Open tables behind the Taza study **"Dubai net rental yields: what is left after the service charge"**. The tables cover the latest 12 months of records and are updated regularly; the period of the current edition is stated under [What is in the tables](#what-is-in-the-tables).
 
-**[Read the study](https://taza.ae/research/dubai-net-yields-2026/)** · **[Open the map of Dubai homes](https://taza.ae/)** · [areas.csv](data/areas.csv) · [city.csv](data/city.csv) · [Method](METHOD.md)
+**[Read the study](https://taza.ae/research/dubai-net-yields-2026/)** · **[Open the map of Dubai homes](https://taza.ae/)** · [areas.csv](data/areas.csv) · [city.csv](data/city.csv) · [areas-levels.csv](data/areas-levels.csv) · [Method](METHOD.md)
 
 Most yield figures quoted for Dubai are gross: a year's rent divided by the price. An owner also pays the building's
 service charge every year. This dataset gives both figures, the yield before the charge and the yield after it, for 26
@@ -29,7 +29,58 @@ sales, registered rental contracts (Ejari) and the owners' association service-c
 - After the charge, Dubai Silicon Oasis is highest (7.01%) and Palm Jumeirah lowest (3.92%).
 - The building matters more than the area: in Jumeirah Village Circle, 110 buildings range from 4.43% to 8.07%.
 
-## By area
+## Last winter and now
+
+The 12-month figure averages a year in which the level of rents and prices changed. The same buildings are therefore also shown
+at two levels: last winter and now (the two windows are dated under [What is in the tables](#what-is-in-the-tables)).
+
+| All 659 buildings | 12 months | Last winter | Now |
+|---|---|---|---|
+| Before the charge (gross) | **7.05%** | 7.7% | 7.0% |
+| After the service charge | **5.85%** | 6.5% | 5.8% |
+
+The two-level figures are quoted to one decimal; each was computed twice by separate code.
+
+<p align="center"><img src="img/chart1-index.png" alt="Resale prices and rents on new contracts and renewals in the same Dubai apartment buildings by month, last winter = 100. The same figures are in data/index-monthly.csv." width="100%"></p>
+
+### By area: yield after the service charge
+
+| Area | Name in the DLD register | 12 months | Last winter | Now | Service charge, AED per sq ft a year | Rent, new contracts | Resale price | Buildings |
+|---|---|---|---|---|---|---|---|---|
+| [Dubai Silicon Oasis](https://taza.ae/dubai/dubai-silicon-oasis/) | Nadd Hessa | 7.01% | 7.2% | 7.0% | 13.79 | −4.0% | −1.6% | 43 |
+| [Production City](https://taza.ae/dubai/production-city/) | Me'Aisem First | 6.83% | 7.3% | 6.8% | 16.20 | −9.9% | −4.8% | 14 |
+| [International City](https://taza.ae/dubai/international-city/) | Al Warsan First | 6.58% | 6.7% | 6.7% | 12.22 | −3.8% | −3.2% | 10 |
+| [International City 3](https://taza.ae/dubai/international-city-3/) | Warsan Fourth | 6.68% | 7.0% | 6.7% | 13.70 | −6.3% | – | 10 |
+| [Dubailand Residence Complex](https://taza.ae/dubai/dubailand-residence-complex/) | Wadi Al Safa 5 | 6.77% | 7.4% | 6.5% | 13.89 | −8.7% | +1.3% | 11 |
+| [Liwan](https://taza.ae/dubai/liwan/) | Wadi Al Safa 2 | 6.49% | 6.8% | 6.5% | 12.94 | −7.0% | −3.7% | 17 |
+| [Al Furjan](https://taza.ae/dubai/al-furjan/) | Jabal Ali First | 6.38% | 7.0% | 6.5% | 14.11 | −10.8% | −5.7% | 22 |
+| [Dubai Sports City](https://taza.ae/dubai/dubai-sports-city/) | Al Hebiah Fourth | 6.75% | 7.3% | 6.4% | 15.66 | −10.2% | +1.4% | 35 |
+| [Dubai Studio City](https://taza.ae/dubai/dubai-studio-city/) | Al Hebiah Second | 6.96% | 7.2% | 6.4% | 18.10 | −13.0% | – | 6 |
+| [Jumeirah Village Triangle](https://taza.ae/dubai/jumeirah-village-triangle/) | Al Barsha South Fifth | 6.60% | 7.0% | 6.4% | 18.55 | −9.6% | −5.2% | 12 |
+| [Arjan](https://taza.ae/dubai/arjan/) | Al Barshaa South Third | 6.58% | 7.3% | 6.3% | 16.01 | −12.9% | −3.4% | 39 |
+| [Majan](https://taza.ae/dubai/majan/) | Wadi Al Safa 3 | 5.97% | 6.3% | 6.1% | 15.01 | −4.6% | +6.7% | 11 |
+| [Jumeirah Village Circle](https://taza.ae/dubai/jumeirah-village-circle/) | Al Barsha South Fourth | 6.15% | 6.7% | 6.1% | 16.72 | −14.0% | −7.1% | 110 |
+| [Meydan One](https://taza.ae/dubai/meydan-one/) | Al Merkadh | 6.04% | 7.0% | 6.0% | 19.83 | −17.5% | −7.0% | 43 |
+| [Dubai South Residential District](https://taza.ae/dubai/dubai-south-residential-district/) | Madinat Al Mataar | 5.96% | 6.5% | 5.9% | 17.70 | −9.0% | −1.9% | 9 |
+| [Town Square](https://taza.ae/dubai/town-square/) | Al Yelayiss 2 | 5.90% | 6.3% | 5.8% | 15.99 | −7.6% | −2.2% | 10 |
+| [DAMAC Hills](https://taza.ae/dubai/damac-hills/) | Al Hebiah Third | 5.85% | 6.5% | 5.8% | 16.62 | −11.9% | −4.3% | 7 |
+| [Jumeirah Lakes Towers](https://taza.ae/dubai/jumeirah-lakes-towers/) | Al Thanyah Fifth | 5.80% | 6.4% | 5.8% | 16.42 | −12.9% | −6.7% | 33 |
+| [Dubai Healthcare City 2](https://taza.ae/dubai/dubai-healthcare-city-2/) | Al Jadaf | 5.63% | 6.4% | 5.6% | 17.69 | −13.8% | −8.9% | 6 |
+| [Sobha Hartland](https://taza.ae/dubai/sobha-hartland/) | Al Merkadh | 5.47% | 6.0% | 5.3% | 16.98 | −12.9% | −3.4% | 15 |
+| [Business Bay](https://taza.ae/dubai/business-bay/) | Business Bay | 5.37% | 6.4% | 5.3% | 19.45 | −17.8% | −5.8% | 50 |
+| [Dubai Hills Estate](https://taza.ae/dubai/dubai-hills-estate/) | Hadaeq Sheikh Mohammed Bin Rashid | 5.16% | 6.0% | 5.0% | 21.04 | −16.5% | −4.0% | 14 |
+| [Dubai Marina](https://taza.ae/dubai/dubai-marina/) | Marsa Dubai | 4.92% | 5.6% | 5.0% | 16.28 | −14.1% | −6.5% | 41 |
+| [Dubai Creek Harbour](https://taza.ae/dubai/dubai-creek-harbour/) | Al Khairan First | 4.61% | 5.2% | 4.5% | 19.57 | −15.8% | −6.2% | 14 |
+| [Downtown Dubai](https://taza.ae/dubai/downtown-dubai/) | Burj Khalifa / Zaabeel Second | 4.54% | 5.1% | 4.4% | 19.45 | −15.8% | −5.7% | 19 |
+| [Palm Jumeirah](https://taza.ae/dubai/palm-jumeirah/) | Palm Jumeirah | 3.92% | 4.3% | 3.7% | 22.84 | −13.4% | −0.8% | 8 |
+
+Changes are now against last winter on the same buildings; a dash means too few records. All columns are in [`data/areas-levels.csv`](data/areas-levels.csv).
+
+<p align="center"><img src="img/chart2-areas.png" alt="Yield after the service charge in 26 areas of Dubai, last winter and now. The same figures are in data/areas-levels.csv." width="100%"></p>
+
+<p align="center"><img src="img/chart3-new-vs-renewal.png" alt="In the same building and size, the rent of a new contract against a renewal, last winter and now. The same figures are in data/areas-levels.csv." width="100%"></p>
+
+## By area, 12 months
 
 <p align="center"><img src="img/areas.png" alt="Rental yield of apartments in 26 areas of Dubai before and after the service charge. The same figures are in data/areas.csv." width="100%"></p>
 
@@ -43,10 +94,14 @@ sales, registered rental contracts (Ejari) and the owners' association service-c
 |---|---|---|
 | [`data/city.csv`](data/city.csv) | 5 | All buildings together, and studio, 1, 2 and 3 bedrooms |
 | [`data/areas.csv`](data/areas.csv) | 26 | A market area with 5 or more buildings and 100 or more rental contracts |
+| [`data/areas-levels.csv`](data/areas-levels.csv) | 26 | The same areas at two levels, last winter and now, beside the 12-month figures; service charge, rent and price changes |
+| [`data/city-levels.csv`](data/city-levels.csv) | 5 | All buildings and each size at the two levels, beside the 12-month figures |
+| [`data/index-monthly.csv`](data/index-monthly.csv) | 24 | A month: same-building index of resale prices, new-contract rents and renewals, with record counts |
 
 The figures of a single building are on its page on [taza.ae](https://taza.ae/); each area row links to the area's page.
 
 Period: sales registered and rental contracts starting from 1 December 2025 to 30 November 2026.
+Last winter: 1 December 2025 to 28 February 2026. Now: 1 September to 30 November 2026.
 DLD files as published on 1 December 2026; service-charge register as published on 22 September 2026.
 The columns are described in [`DATA-DICTIONARY.md`](DATA-DICTIONARY.md).
 
