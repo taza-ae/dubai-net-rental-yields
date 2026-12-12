@@ -137,6 +137,7 @@ See [`LICENSE.md`](LICENSE.md). They contain no rows of the registers themselves
 - The building pages of taza.ae open on the current level of price and rent and can show a different yield for the same
   building; their "12-month average" switch gives the figure of these tables for the same period.
 - Editions and corrections are listed in [`CHANGELOG.md`](CHANGELOG.md).
+- The same figures as a board, one card per area: [Dubai rental yields by area](https://github.com/users/taza-ae/projects/3).
 - Questions and corrections: [open an issue](https://github.com/taza-ae/dubai-net-rental-yields/issues/new/choose) or write to info@taza.ae
 
 About Taza: [taza.ae](https://taza.ae/) is a free map of Dubai homes that shows registered prices, rents and yields for
