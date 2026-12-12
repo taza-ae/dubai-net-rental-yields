@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Write to us
+    url: https://taza.ae/research/
+    about: The address for questions and corrections is on the page (info@taza.ae). A person answers.
+  - name: A figure of a single building
+    url: https://taza.ae/
+    about: Building figures are on the building's page on taza.ae, not in this repository.
