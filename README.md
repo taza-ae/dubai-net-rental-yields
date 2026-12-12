@@ -1,10 +1,10 @@
 <p align="center">
-  <a href="https://taza.ae/research/dubai-net-yields-2026/"><img src="img/cover.png" alt="Dubai net rental yields: 7.05% before the service charge, 5.85% after it. 659 buildings, 15,327 sales, 59,819 rental contracts. Dubai Land Department open data, 12 months to 30 November 2026." width="100%"></a>
+  <a href="https://taza.ae/research/dubai-net-yields-2026/"><img src="img/cover.png" alt="Dubai net rental yields: 7.05% before the service charge, 5.85% after it. 659 buildings, 15,327 sales, 59,819 rental contracts. Dubai Land Department open data, latest 12 months of records." width="100%"></a>
 </p>
 
-# Dubai net rental yields, 12 months to 30 November 2026
+# Dubai net rental yields
 
-Open tables behind the Taza study **"Dubai net rental yields 2026: what is left after the service charge"**.
+Open tables behind the Taza study **"Dubai net rental yields: what is left after the service charge"**. The tables cover the latest 12 months of records and are updated regularly; the period of the current edition is stated under [What is in the tables](#what-is-in-the-tables).
 
 **[Read the study](https://taza.ae/research/dubai-net-yields-2026/)** · **[Open the map of Dubai homes](https://taza.ae/)** · [areas.csv](data/areas.csv) · [city.csv](data/city.csv) · [Method](METHOD.md)
 
