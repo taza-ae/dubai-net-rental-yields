@@ -4,6 +4,8 @@
 
 # Dubai net rental yields
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25164676.svg)](https://doi.org/10.5281/zenodo.25164676)
+
 Open tables behind the Taza study **"Dubai net rental yields: what is left after the service charge"**. The tables cover the latest 12 months of records and are updated regularly; the period of the current edition is stated under [What is in the tables](#what-is-in-the-tables).
 
 **[Read the study](https://taza.ae/research/dubai-net-yields-2026/)** · **[Open the map of Dubai homes](https://taza.ae/)** · [areas.csv](data/areas.csv) · [city.csv](data/city.csv) · [areas-levels.csv](data/areas-levels.csv) · [Method](METHOD.md) · [Data dictionary](DATA-DICTIONARY.md) · [How to cite](#how-to-cite)
@@ -133,7 +135,7 @@ See [`LICENSE.md`](LICENSE.md). They contain no rows of the registers themselves
 Please cite the edition you used and name the Dubai Land Department as the source of the records:
 
 > Taza, "Dubai net rental yields, 12 months to 30 November 2026", December 2026,
-> https://taza.ae/research/dubai-net-yields-2026/. Source of the records: Dubai Land Department open data.
+> https://taza.ae/research/dubai-net-yields-2026/, https://doi.org/10.5281/zenodo.25164676. Source of the records: Dubai Land Department open data.
 
 The citation is also in [`CITATION.cff`](CITATION.cff): GitHub's **Cite this repository** button in the sidebar gives it in
 APA and BibTeX.
@@ -145,6 +147,7 @@ APA and BibTeX.
   year         = {2026},
   month        = dec,
   howpublished = {\url{https://taza.ae/research/dubai-net-yields-2026/}},
+  doi          = {10.5281/zenodo.25164676},
   note         = {Open tables: https://github.com/taza-ae/dubai-net-rental-yields. Source of the records: Dubai Land Department open data}
 }
 ```
