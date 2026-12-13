@@ -6,7 +6,7 @@
 
 Open tables behind the Taza study **"Dubai net rental yields: what is left after the service charge"**. The tables cover the latest 12 months of records and are updated regularly; the period of the current edition is stated under [What is in the tables](#what-is-in-the-tables).
 
-**[Read the study](https://taza.ae/research/dubai-net-yields-2026/)** · **[Open the map of Dubai homes](https://taza.ae/)** · [areas.csv](data/areas.csv) · [city.csv](data/city.csv) · [areas-levels.csv](data/areas-levels.csv) · [Method](METHOD.md)
+**[Read the study](https://taza.ae/research/dubai-net-yields-2026/)** · **[Open the map of Dubai homes](https://taza.ae/)** · [areas.csv](data/areas.csv) · [city.csv](data/city.csv) · [areas-levels.csv](data/areas-levels.csv) · [Method](METHOD.md) · [Data dictionary](DATA-DICTIONARY.md) · [How to cite](#how-to-cite)
 
 Most yield figures quoted for Dubai are gross: a year's rent divided by the price. An owner also pays the building's
 service charge every year. This dataset gives both figures, the yield before the charge and the yield after it, for 26
@@ -117,18 +117,37 @@ Rent and price are matched inside one finished building for one bedroom size: th
 median yearly rent of 5 or more contracts in the same 12 months. Net yield = (rent − service charge per sq ft × size of the
 flat) ÷ price. Areas and the city are averages of those pairs weighted by the number of contracts.
 
-The full method, with every rule, exclusion and known limit, is in [`METHOD.md`](METHOD.md).
+The full method, with every rule, exclusion and known limit, is in [`METHOD.md`](METHOD.md) and in the
+[method section of the study](https://taza.ae/research/dubai-net-yields-2026/#ys-method).
 
 **"Net" means after the service charge only.** Vacancy, letting and management fees, repairs, cooling billed by use,
 insurance, mortgage interest and the cost of buying are not deducted. A landlord's return on a given flat is lower.
 
-## Reuse and citation
+## Reuse
 
 The tables are Taza's derived figures, free to reuse under CC BY 4.0 with credit and a link to the study page.
 See [`LICENSE.md`](LICENSE.md). They contain no rows of the registers themselves.
 
+## How to cite
+
+Please cite the edition you used and name the Dubai Land Department as the source of the records:
+
 > Taza, "Dubai net rental yields, 12 months to 30 November 2026", December 2026,
 > https://taza.ae/research/dubai-net-yields-2026/. Source of the records: Dubai Land Department open data.
+
+The citation is also in [`CITATION.cff`](CITATION.cff): GitHub's **Cite this repository** button in the sidebar gives it in
+APA and BibTeX.
+
+```bibtex
+@misc{taza_dubai_net_rental_yields,
+  author       = {{Taza}},
+  title        = {Dubai net rental yields, 12 months to 30 November 2026},
+  year         = {2026},
+  month        = dec,
+  howpublished = {\url{https://taza.ae/research/dubai-net-yields-2026/}},
+  note         = {Open tables: https://github.com/taza-ae/dubai-net-rental-yields. Source of the records: Dubai Land Department open data}
+}
+```
 
 ## Notes
 

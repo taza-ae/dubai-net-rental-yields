@@ -1,0 +1,32 @@
+{
+  "title": "Dubai net rental yields: open tables by area and for the city",
+  "upload_type": "dataset",
+  "description": "<p>Rental yield of apartments in Dubai before and after the building service charge, for the city and 26 of its areas. Calculated by Taza from open data of the Dubai Land Department: registered sales, registered rental contracts (Ejari) and the owners' association service-charge register. Derived aggregates only; no rows of the registers.</p><p>The period of each edition is stated in the data files and in CHANGELOG.md. Method: <a href=\"https://taza.ae/research/dubai-net-yields-2026/#ys-method\">https://taza.ae/research/dubai-net-yields-2026/#ys-method</a>. The Dubai Land Department has not reviewed or endorsed these figures.</p>",
+  "creators": [
+    {
+      "name": "Taza"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "Dubai",
+    "UAE",
+    "rental yield",
+    "net yield",
+    "service charge",
+    "residential property",
+    "real estate",
+    "Ejari",
+    "Dubai Land Department",
+    "open data"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://taza.ae/research/dubai-net-yields-2026/",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-report"
+    }
+  ]
+}
