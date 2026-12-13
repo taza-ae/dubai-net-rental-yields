@@ -14,6 +14,7 @@ version: "2026.12"
 date-released: "2026-12-12"
 url: "https://taza.ae/research/dubai-net-yields-2026/"
 repository-code: "https://github.com/taza-ae/dubai-net-rental-yields"
+doi: "10.5281/zenodo.25164676"
 license: CC-BY-4.0
 keywords:
   - Dubai
