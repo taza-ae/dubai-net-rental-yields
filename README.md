@@ -90,6 +90,19 @@ Changes are now against last winter on the same buildings; a dash means too few 
 
 <p align="center"><img src="img/sizes.png" alt="Rental yield by bedroom size before and after the service charge. The same figures are in data/city.csv." width="100%"></p>
 
+## Figures for encyclopaedias
+
+Plain, unbranded SVG charts for Wikipedia, Wikimedia Commons, textbooks and news graphics, in [`figures/`](figures/),
+drawn from the 12-month tables (12 months to 30 November 2026):
+
+| File | What it shows |
+|---|---|
+| [`Dubai_rental_yield_by_area_2026.svg`](figures/Dubai_rental_yield_by_area_2026.svg) | Gross and net yield in the 26 areas of `data/areas.csv` |
+| [`Dubai_rental_yield_by_bedrooms_2026.svg`](figures/Dubai_rental_yield_by_bedrooms_2026.svg) | Gross and net yield by bedroom count, from `data/city.csv` |
+
+They are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); attribution: **Taza (https://taza.ae)**.
+They rebuild from the tables with `python figures/build_charts.py`.
+
 ## What is in the tables
 
 | File | Rows | What a row is |

@@ -5,6 +5,9 @@ listed here with its date and what it changed.
 
 ## 2026.12, published 12 December 2026
 
+- Added 14 December 2026, with no change to the figures: `figures/`, two SVG charts of the 12-month tables (gross and net
+  yield by area and by bedroom count), plain and unbranded for encyclopaedias, CC BY 4.0, and `figures/build_charts.py`.
+
 - First edition. Period: 1 December 2025 to 30 November 2026.
 - Dubai Land Department files as published on 1 December 2026; service-charge register as published on 22 September 2026.
 - `data/city.csv` (5 rows) and `data/areas.csv` (26 areas), method and data dictionary.
