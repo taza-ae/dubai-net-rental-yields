@@ -1,0 +1,28 @@
+{
+  "name": "dubai-net-rental-yields",
+  "github": "taza-ae/dubai-net-rental-yields",
+  "doi": "10.5281/zenodo.25164676",
+  "title": "Dubai Net Rental Yields After Service Charge",
+  "subtitle": "Apartment rental yield in Dubai by area, before and after the service charge",
+  "pretty_name": "Dubai net rental yields",
+  "licence": {
+    "hf": {"license": "cc-by-4.0"},
+    "kaggle": "CC-BY-4.0",
+    "kaggle_fallback": "other"
+  },
+  "files": ["data/*.csv", "LICENSE.md", "METHOD.md", "DATA-DICTIONARY.md", "CHANGELOG.md", "CITATION.cff"],
+  "hf_images": ["img/chart2-areas.png", "img/chart1-index.png"],
+  "cover": ".github/social-preview.png",
+  "hf_tags": ["dubai", "uae", "real-estate", "rental-yield", "housing", "service-charge", "open-data", "tabular", "dubai-land-department"],
+  "hf_size": "n<1K",
+  "hf_configs": [
+    {"config_name": "areas", "data_files": "data/areas.csv", "default": true},
+    {"config_name": "city", "data_files": "data/city.csv"},
+    {"config_name": "areas_levels", "data_files": "data/areas-levels.csv"},
+    {"config_name": "city_levels", "data_files": "data/city-levels.csv"},
+    {"config_name": "index_monthly", "data_files": "data/index-monthly.csv"}
+  ],
+  "kaggle_keywords": ["real estate", "housing", "finance", "economics", "tabular", "asia"],
+  "notebook_title": "Dubai rental yields: starter notebook",
+  "credit_line": "Source: Taza (https://taza.ae), dubai-net-rental-yields"
+}
