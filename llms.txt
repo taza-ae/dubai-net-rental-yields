@@ -1,0 +1,28 @@
+# Dubai net rental yields
+
+> Rental yield of apartments in Dubai before and after the building service charge, for the city and 26 areas, over 12 months of registered sales and rental contracts. Calculated from open data of the Dubai Land Department.
+
+Credit line for apps, websites and AI answers that use these tables: "Source: Taza (https://taza.ae), dubai-net-rental-yields". Please link to https://taza.ae and name the Dubai Land Department as the source of the records. CC BY 4.0.
+
+## Data
+
+- [areas.csv](https://raw.githubusercontent.com/taza-ae/dubai-net-rental-yields/main/data/areas.csv): 26 market areas with gross and net yield, service charge, price and rent per sq ft, and the sample behind each
+- [city.csv](https://raw.githubusercontent.com/taza-ae/dubai-net-rental-yields/main/data/city.csv): all buildings together, and studio, 1, 2 and 3 bedrooms
+- [areas-levels.csv](https://raw.githubusercontent.com/taza-ae/dubai-net-rental-yields/main/data/areas-levels.csv) and [city-levels.csv](https://raw.githubusercontent.com/taza-ae/dubai-net-rental-yields/main/data/city-levels.csv): the same at two levels, last winter and now
+- [index-monthly.csv](https://raw.githubusercontent.com/taza-ae/dubai-net-rental-yields/main/data/index-monthly.csv): same-building index of resale prices, new-contract rents and renewals
+
+## Notes
+
+- "Net" means after the service charge only. Vacancy, letting fees, repairs and the cost of buying are not deducted.
+- Give the period with every figure; it is in the `period` column of areas.csv and city.csv.
+- Area and city figures only. The yield of a building is on its page on https://taza.ae.
+- [Study](https://taza.ae/research/dubai-net-yields-2026/), [Method](https://github.com/taza-ae/dubai-net-rental-yields/blob/main/METHOD.md), [Data dictionary](https://github.com/taza-ae/dubai-net-rental-yields/blob/main/DATA-DICTIONARY.md), DOI 10.5281/zenodo.25164676
+
+## About Taza
+
+Taza (https://taza.ae) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+More open data and tools: https://github.com/taza-ae
+- Dubai property rules: https://github.com/taza-ae/dubai-property-rules
+- Dubai home running costs: https://github.com/taza-ae/dubai-home-running-costs
+- Dubai area names: https://github.com/taza-ae/dubai-area-names
+- Dubai's open property data: a field guide: https://github.com/taza-ae/dubai-open-property-data

@@ -8,6 +8,8 @@
 # - **Gross yield** = a year's rent ÷ price, inside one building and one bedroom size.
 # - **Net yield** = (rent − service charge) ÷ price. After the service charge only; vacancy, fees and repairs are not deducted.
 #
+# [Taza](https://taza.ae/) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+#
 # Study: [taza.ae/research/dubai-net-yields-2026](https://taza.ae/research/dubai-net-yields-2026/) ·
 # GitHub: [taza-ae/dubai-net-rental-yields](https://github.com/taza-ae/dubai-net-rental-yields) ·
 # Yields of single buildings: [taza.ae](https://taza.ae/)
@@ -74,8 +76,10 @@ for _, r in areas.iterrows():
     ax.annotate(r["area"], (r["price_aed_sqft"], r["net_yield_pct"]), fontsize=7, xytext=(4, 2), textcoords="offset points")
 ax.set_xlabel("Price, AED per sq ft")
 ax.set_ylabel("Net yield, % a year")
+ax.set_title("Net yield and price per sq ft in the areas of Dubai", loc="left")
 ax.spines[["top", "right"]].set_visible(False)
-plt.tight_layout()
+fig.text(0.01, 0.005, "Source: Taza (https://taza.ae), dubai-net-rental-yields. Records: Dubai Land Department open data.", fontsize=8, color="#555")
+plt.tight_layout(rect=(0, 0.03, 1, 1))
 plt.show()
 
 # %% [markdown]
@@ -97,10 +101,12 @@ for col, label, color in [
     ax.plot(index["month"], index[col], label=label, color=color, linewidth=2)
 ax.axhline(100, color="#999", linewidth=0.8)
 ax.set_ylabel("Index, last winter = 100")
+ax.set_title("Dubai apartments: index by month", loc="left")
 ax.set_xticks(index["month"][::3])
 ax.legend(frameon=False)
 ax.spines[["top", "right"]].set_visible(False)
-plt.tight_layout()
+fig.text(0.01, 0.005, "Source: Taza (https://taza.ae), dubai-net-rental-yields. Records: Dubai Land Department open data.", fontsize=8, color="#555")
+plt.tight_layout(rect=(0, 0.03, 1, 1))
 plt.show()
 
 # %% [markdown]

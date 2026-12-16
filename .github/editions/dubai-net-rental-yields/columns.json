@@ -1,0 +1,143 @@
+{
+ "areas-levels.csv": {
+  "description": "The 26 areas at two levels, last winter and now, with changes in rent and price",
+  "columns": {
+   "area": "Market area as named on taza.ae",
+   "dld_area_name": "Name of the same place in the Dubai Land Department register",
+   "rank_net_now": "Place among the 26 areas by net yield, now (Sep to Nov 2026); 1 is the highest",
+   "rank_net_before": "Place among the 26 areas by net yield, last winter (Dec 2025 to Feb 2026); 1 is the highest",
+   "net_now": "Yield after the service charge, percent a year, now (Sep to Nov 2026)",
+   "net_before": "Yield after the service charge, percent a year, last winter (Dec 2025 to Feb 2026)",
+   "net_change_points": "net_now minus net_before, percentage points",
+   "gross_now": "Yield before the service charge, percent a year, now (Sep to Nov 2026)",
+   "gross_before": "Yield before the service charge, percent a year, last winter (Dec 2025 to Feb 2026)",
+   "net_12m": "Yield after the service charge, 12 months to 30 November 2026",
+   "gross_12m": "Yield before the service charge, 12 months to 30 November 2026",
+   "rent_new_chg": "Change of rent on new contracts, now against last winter, percent",
+   "rent_new_n_before": "New contracts behind the rent change, last winter (Dec 2025 to Feb 2026)",
+   "rent_new_n_now": "New contracts behind the rent change, now (Sep to Nov 2026)",
+   "rent_renew_chg": "Change of rent on renewals, now against last winter, percent",
+   "rent_renew_n_before": "Renewals behind the rent change, last winter (Dec 2025 to Feb 2026)",
+   "rent_renew_n_now": "Renewals behind the rent change, now (Sep to Nov 2026)",
+   "price_chg": "Change of the resale price per sq ft, now against last winter, percent",
+   "price_n_before": "Resales behind the price change, last winter (Dec 2025 to Feb 2026)",
+   "price_n_now": "Resales behind the price change, now (Sep to Nov 2026)",
+   "sc_share_before": "Service charge as a share of the rent, last winter (Dec 2025 to Feb 2026)",
+   "sc_share_now": "Service charge as a share of the rent, now (Sep to Nov 2026)",
+   "years_before": "Price divided by one year of gross rent, last winter (Dec 2025 to Feb 2026)",
+   "years_now": "Price divided by one year of gross rent, now (Sep to Nov 2026)",
+   "tenant_pairs": "Building-and-size pairs with 5 or more new contracts and 5 or more renewals in both periods",
+   "new_cheaper_share_before": "Share of building-and-size pairs where the median new contract is below the median renewal, last winter (Dec 2025 to Feb 2026)",
+   "new_cheaper_share_now": "Share of building-and-size pairs where the median new contract is below the median renewal, now (Sep to Nov 2026)",
+   "new_vs_renewal_gap_pct_before": "Median gap between a new contract and a renewal, percent, last winter (Dec 2025 to Feb 2026)",
+   "new_vs_renewal_gap_pct_now": "Median gap between a new contract and a renewal, percent, now (Sep to Nov 2026)",
+   "new_vs_renewal_gap_aed_now": "Median gap between a new contract and a renewal, AED a year, now (Sep to Nov 2026)",
+   "sc_aed_sqft_median": "Registered service charge of the middle building, AED per sq ft a year",
+   "sc_aed_sqft_p25": "Service charge, lower quarter of buildings, AED per sq ft a year",
+   "sc_aed_sqft_p75": "Service charge, upper quarter of buildings, AED per sq ft a year",
+   "buildings": "Buildings behind the row",
+   "pairs": "Building-and-size pairs behind the row",
+   "net_now_check": "The same yield from the stored level of the live map, for checking",
+   "check_gap_points": "Gap between net_now and net_now_check; above 0.15 treat net_now as approximate",
+   "taza_url": "The area's page"
+  }
+ },
+ "areas.csv": {
+  "description": "26 market areas: yield before and after the service charge, 12 months to 30 November 2026",
+  "columns": {
+   "area": "Name of the area",
+   "rank_net": "Place among the areas by net yield; 1 is the highest",
+   "rank_gross": "Place among the areas by gross yield; 1 is the highest",
+   "gross_yield_pct": "Yield before the service charge, percent a year, weighted by rental contracts",
+   "net_yield_pct": "Yield after the service charge, percent a year, weighted by rental contracts",
+   "service_charge_drag_points": "Gross minus net, percentage points",
+   "service_charge_share_of_rent_pct": "Service charge ÷ rent, weighted",
+   "service_charge_median_aed_sqft": "Median service charge among the area's buildings, AED per sq ft a year",
+   "service_charge_min_aed_sqft": "Lowest building charge in the area, AED per sq ft a year",
+   "service_charge_max_aed_sqft": "Highest building charge in the area, AED per sq ft a year",
+   "price_aed_sqft": "Weighted registered price, AED per sq ft",
+   "rent_aed_sqft": "Weighted rent, AED per sq ft a year",
+   "buildings": "Buildings behind the row",
+   "building_size_pairs": "Building-and-size pairs behind the row",
+   "sales": "Registered sales behind the prices",
+   "rental_contracts": "Rental contracts behind the rents",
+   "building_net_min_pct": "Net yield of the lowest building in the area, percent a year",
+   "building_net_p25_pct": "Net yield of the lower quarter of buildings in the area, percent a year",
+   "building_net_median_pct": "Net yield of the middle building in the area, percent a year",
+   "building_net_p75_pct": "Net yield of the upper quarter of buildings in the area, percent a year",
+   "building_net_max_pct": "Net yield of the highest building in the area, percent a year",
+   "period": "Period of the records, start/end",
+   "taza_url": "The area's page on taza.ae"
+  }
+ },
+ "city-levels.csv": {
+  "description": "The city and each size at the same two levels",
+  "columns": {
+   "scope": "All sizes, studio, 1br, 2br or 3br",
+   "gross_12m": "Yield before the service charge, 12 months to 30 November 2026",
+   "net_12m": "Yield after the service charge, 12 months to 30 November 2026",
+   "gross_pre": "Yield before the service charge, percent a year, last winter (Dec 2025 to Feb 2026)",
+   "gross_now": "Yield before the service charge, percent a year, now (Sep to Nov 2026)",
+   "net_pre": "Yield after the service charge, percent a year, last winter (Dec 2025 to Feb 2026)",
+   "net_now": "Yield after the service charge, percent a year, now (Sep to Nov 2026)",
+   "sc_share_pre": "Service charge as a share of the rent, last winter (Dec 2025 to Feb 2026)",
+   "sc_share_now": "Service charge as a share of the rent, now (Sep to Nov 2026)",
+   "years_pre": "Price divided by one year of gross rent, last winter (Dec 2025 to Feb 2026)",
+   "years_now": "Price divided by one year of gross rent, now (Sep to Nov 2026)",
+   "rent_chg": "Change of rent of the same pairs, now against last winter, percent",
+   "price_chg": "Change of the resale price per sq ft, now against last winter, percent",
+   "buildings": "Buildings behind the row",
+   "pairs": "Building-and-size pairs behind the row",
+   "sales": "Registered sales behind the prices",
+   "contracts": "Rental contracts behind the rents"
+  }
+ },
+ "city.csv": {
+  "description": "All buildings together, and studio, 1, 2 and 3 bedrooms",
+  "columns": {
+   "scope": "all sizes, studio, 1br, 2br or 3br",
+   "gross_yield_pct": "Weighted gross yield of the pairs that have a service charge on record",
+   "net_yield_pct": "Weighted net yield of the same pairs",
+   "service_charge_drag_points": "Gross minus net, percentage points",
+   "service_charge_share_of_rent_pct": "Service charge in AED a year ÷ rent, weighted",
+   "price_aed_sqft": "Weighted price per sq ft of the pairs",
+   "rent_aed_sqft": "Weighted yearly rent per sq ft",
+   "service_charge_aed_sqft": "Weighted service charge per sq ft a year",
+   "buildings": "Buildings behind the row",
+   "building_size_pairs": "Pairs behind the row",
+   "sales": "Registered sales behind the prices",
+   "rental_contracts": "Rental contracts behind the rents",
+   "period": "Period of the records, start/end"
+  }
+ },
+ "index-monthly.csv": {
+  "description": "Monthly index of resale prices, new-contract rents and renewals, same buildings",
+  "columns": {
+   "month": "Month, YYYY-MM",
+   "resale_price_index": "Resale price of the same buildings and sizes; December 2025 to February 2026 = 100",
+   "resale_sales": "Resales of the month behind the index",
+   "new_contract_rent_index": "Rent on new contracts, same buildings and sizes; December 2025 to February 2026 = 100",
+   "new_contracts": "New contracts of the month behind the index",
+   "renewal_rent_index": "Rent on renewals, same buildings and sizes; December 2025 to February 2026 = 100",
+   "renewals": "Renewals of the month behind the index"
+  }
+ },
+ "LICENSE.md": {
+  "description": "Licence of the tables and of the source records"
+ },
+ "METHOD.md": {
+  "description": "How the tables are made, and their limits"
+ },
+ "DATA-DICTIONARY.md": {
+  "description": "Every column explained"
+ },
+ "CHANGELOG.md": {
+  "description": "What changed in each edition"
+ },
+ "CITATION.cff": {
+  "description": "Citation for papers"
+ },
+ "NOTICE": {
+  "description": "Credit line"
+ }
+}

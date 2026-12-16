@@ -1,7 +1,7 @@
 {
   "title": "Dubai net rental yields: open tables by area and for the city",
   "upload_type": "dataset",
-  "description": "<p>Rental yield of apartments in Dubai before and after the building service charge, for the city and 26 of its areas. Calculated by Taza from open data of the Dubai Land Department: registered sales, registered rental contracts (Ejari) and the owners' association service-charge register. Derived aggregates only; no rows of the registers.</p><p>The period of each edition is stated in the data files and in CHANGELOG.md. Method: <a href=\"https://taza.ae/research/dubai-net-yields-2026/#ys-method\">https://taza.ae/research/dubai-net-yields-2026/#ys-method</a>. The Dubai Land Department has not reviewed or endorsed these figures.</p>",
+  "description": "<p>Rental yield of apartments in Dubai before and after the building service charge, for the city and 26 of its areas. Calculated by Taza from open data of the Dubai Land Department: registered sales, registered rental contracts (Ejari) and the owners' association service-charge register. Derived aggregates only; no rows of the registers.</p><p>The period of each edition is stated in the data files and in CHANGELOG.md. Method: <a href=\"https://taza.ae/research/dubai-net-yields-2026/#ys-method\">https://taza.ae/research/dubai-net-yields-2026/#ys-method</a>. The Dubai Land Department has not reviewed or endorsed these figures.</p><p><a href=\"https://taza.ae/\">Taza</a> is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.</p>",
   "creators": [
     {
       "name": "Taza"
@@ -27,6 +27,21 @@
       "identifier": "https://taza.ae/research/dubai-net-yields-2026/",
       "relation": "isDocumentedBy",
       "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://huggingface.co/datasets/taza-ae/dubai-net-rental-yields",
+      "relation": "isVariantFormOf",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.kaggle.com/datasets/tazaae/dubai-net-rental-yields",
+      "relation": "isVariantFormOf",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://github.com/taza-ae",
+      "relation": "isPartOf",
+      "resource_type": "other"
     }
   ]
 }

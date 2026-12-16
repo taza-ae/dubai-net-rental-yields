@@ -42,7 +42,7 @@ Period of the records: **{{FIRST:data/city.csv:period}}**. Synced from GitHub re
 | `data/city-levels.csv` | {{ROWS:data/city-levels.csv}} | The city and each size at the two levels |
 | `data/index-monthly.csv` | {{ROWS:data/index-monthly.csv}} | A month: same-building index of resale prices, new-contract rents and renewals |
 
-Every column is described in `DATA-DICTIONARY.md`; every rule of the calculation is in `METHOD.md`. Money is in AED,
+Every column is described in `DATA-DICTIONARY.md`; the method is in `METHOD.md`. Money is in AED,
 areas in square feet, yields in percent a year. Figures of single buildings are not in these tables; they are on each
 building's page on [taza.ae](https://taza.ae/), and each area row links to its area page.
 
@@ -88,6 +88,32 @@ for the city only, and no rows of the registers**. A plain field guide to the DL
 Known limits, in short: net is after the service charge only; buildings without a service charge on record are left
 out; rents are mostly new contracts, so an owner with a sitting tenant earns less; floor, view and condition are not in
 the register. All eight limits are in `METHOD.md`, section 7.
+
+## FAQ
+
+**What is the rental yield in Dubai?**
+
+In the 12 months to 30 November 2026, apartments in 659 finished buildings returned **7.05%** a year before the
+service charge and **5.85%** after it. Vacancy, letting fees and repairs are not deducted.
+
+**How much of the rent does the service charge take?**
+
+**16.4%** of the rent on average, or 1.20 percentage points of yield, in the same 12 months.
+
+**Which area of Dubai has the highest net rental yield?**
+
+Of the 26 areas in the table, Dubai Silicon Oasis is highest after the service charge (**7.01%**) and Palm Jumeirah is
+lowest (**3.92%**). The order is in [`data/areas.csv`](https://github.com/taza-ae/dubai-net-rental-yields/blob/main/data/areas.csv), column `rank_net`.
+
+**Do smaller flats yield more?**
+
+Yes, in these records. Studios returned 6.63% after the service charge, one-bedroom flats 5.71%, two-bedroom flats
+5.12% and three-bedroom flats 4.65%.
+
+**Where do the figures come from?**
+
+From registered sales, registered rental contracts and the service-charge register of the Dubai Land Department.
+Asking prices are not used.
 
 ## Licence
 
@@ -158,6 +184,21 @@ on https://taza.ae/. A short guide for language models: https://taza.ae/llms.txt
 
 ## About Taza
 
-[taza.ae](https://taza.ae/) is a free map of Dubai homes that shows registered prices, rents and yields for each
-building, from official records. Questions and corrections: [open an issue on GitHub]({{GITHUB_URL}}/issues) or write
-to info@taza.ae.
+[Taza](https://taza.ae/) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools
+about the city. Questions and corrections: [open an issue on GitHub]({{GITHUB_URL}}/issues) or write to info@taza.ae.
+
+## More open data from Taza
+
+- [Dubai property rules](https://github.com/taza-ae/dubai-property-rules): purchase fees, mortgage caps, rent
+  increases, Ejari and the Golden Visa as data, each with its official source
+- [Dubai home running costs](https://github.com/taza-ae/dubai-home-running-costs): DEWA tariffs, the housing and
+  sewerage fees, Salik and parking as data, with Python and JavaScript libraries
+- [Dubai area names](https://github.com/taza-ae/dubai-area-names): the official spellings of each area in English and
+  Arabic, sent to one id
+- [Dubai's open property data: a field guide](https://github.com/taza-ae/dubai-open-property-data): where the official
+  registers are, what their columns mean and what to watch for
+- [All open data and tools from Taza](https://github.com/taza-ae)
+
+On the map at taza.ae: [the study behind these tables](https://taza.ae/research/dubai-net-yields-2026/) ·
+[what a service charge pays for](https://taza.ae/management/#mg-sc) ·
+[yields and prices by area](https://taza.ae/dubai/).

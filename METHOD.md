@@ -1,7 +1,7 @@
 # Dubai net rental yields, 12 months to 30 November 2026: method
 
-Taza research, 12 December 2026. This file says exactly how every figure of the study is made, so that a reader with the same open
-files can make them again. The definitions are the ones the live pages of taza.ae use for "gross yield" and "yield after the charge";
+Taza research, 12 December 2026. This file says how the figures of the study are made: the sources, the rules, the thresholds and the
+known limits. Section 6 says how close a recount from the open files comes. The definitions are the ones the live pages of taza.ae use for "gross yield" and "yield after the charge";
 the study adds only the aggregation to areas and to the city (section 5) and three exclusions (section 4).
 
 ## 1. Sources
@@ -30,7 +30,7 @@ almost never pass the thresholds). Rent and price are never taken from different
 **Which rows belong to a building.** A sale or a contract belongs to a building by the register's own project number
 (`project_number`), or, for the towers the register files without a number, by the building name inside its area. Rental contracts
 carry no building name, so contracts without a project number are used only where their exact registered area ties them to one
-building (the rules are on https://taza.ae/research/).
+building (the main rules are on https://taza.ae/research/).
 
 **Sales counted.**
 - `trans_group_en` = Sales, property type Unit, a home (not an office, shop, hotel room or whole building), usage Residential or Hospitality.
@@ -62,9 +62,9 @@ Buildings not finished have no yield.
 **Service charge.** For each building, the latest budget year in the DLD register: the sum of all Residential budget lines per sq ft a
 year, minus the line "Income". Lines for unit air conditioning are kept apart (they are billed by use, and the building tables keep them in their
 own column); parking, meter installation and storage units are lump sums and are left out. This rule gives the same figure as the DLD
-Service Charge Index for 11 of 11 buildings read by hand. The register has no common number with the sales register, so a register entry
-is tied to a building by its name and community; where the towers of one project have different charges, the middle one is used and the
-lowest and highest are given beside it. A reader cannot remake this join mechanically. The charge used for a building is shown on that building's page on
+Service Charge Index for 11 of 11 buildings read by hand. The register has no project number of its own. Part of its entries carry a
+project id that leads to one through the DLD `projects` file; this study ties every entry to a building by its name and community; where the towers of one project have different charges, the middle one is used and the
+lowest and highest are given beside it. The charge used for a building is shown on that building's page on
 taza.ae, where it can be checked against the index.
 
 **Net yield of the pair** = (rent − service charge per sq ft × size in sq ft) ÷ price.
@@ -109,8 +109,8 @@ Take the three DLD tables of section 1, apply section 3 per project number and b
 A plain recount of that kind, joining the service charge by the register's project number (which exists for about a quarter of
 the buildings) and skipping the block-deal and outlier rules, lands near the study's figures and not exactly on them: on the same
 building and size the gross yields differ by a median of 0.00 points and the net yields by 0.02 points. The join of the service
-charge to a building is by name and community and cannot be remade mechanically; the charge used for a building is shown on its page
-on taza.ae.
+charge to a building is by name and community, and that list is not part of this repository; the charge used for a building is shown
+on its page on taza.ae.
 
 ## 7. Known limits
 
@@ -124,7 +124,7 @@ on taza.ae.
 4. **Rent is mostly new contracts.** Tenants who renew usually pay less than the new-contract rent, so an owner with a sitting tenant earns
    less than the figure. Prices are registered prices, not asking prices.
 5. **2026 was not one market.** Prices and rents moved in March 2026; a 12-month median mixes the months before and after. The study uses the
-   plain 12 months because anyone can remake them. The live building pages of taza.ae open on "today's level" instead and can show a
+   plain 12 months because that is the simplest period to check against the registers. The live building pages of taza.ae open on "today's level" instead and can show a
    different figure for the same building; the page's switch "12-month average" gives the figure used here.
 6. **Small samples.** A pair can stand on 5 sales and 5 contracts. Area and city figures stand on hundreds or thousands of records; a single
    building's figure should be read with its counts, which the building's page gives.

@@ -5,6 +5,12 @@ listed here with its date and what it changed.
 
 ## 2026.12, published 12 December 2026
 
+- Corrected 17 December 2026, with no change to the figures: `METHOD.md` said that the service-charge register has no
+  common number with the sales register and that the join cannot be remade mechanically. Part of its entries carry a
+  project id that leads to a project number through the DLD `projects` file. `METHOD.md` and the README also no longer
+  say that every rule is listed there or on taza.ae/research/: the main ones are.
+- Added 17 December 2026, with no change to the figures: README FAQ, credit line, notes for AI assistants, `llms.txt`
+  and `NOTICE`.
 - Added 14 December 2026, with no change to the figures: `figures/`, two SVG charts of the 12-month tables (gross and net
   yield by area and by bedroom count), plain and unbranded for encyclopaedias, CC BY 4.0, and `figures/build_charts.py`.
 

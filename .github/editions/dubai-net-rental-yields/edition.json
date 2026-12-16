@@ -24,5 +24,8 @@
   ],
   "kaggle_keywords": ["real estate", "housing", "finance", "economics", "tabular", "asia"],
   "notebook_title": "Dubai rental yields: starter notebook",
-  "credit_line": "Source: Taza (https://taza.ae), dubai-net-rental-yields"
+  "credit_line": "Source: Taza (https://taza.ae), dubai-net-rental-yields",
+  "update_frequency": "quarterly",
+  "sources": "Dubai Land Department open data on the [Dubai Data portal](https://data.dubai/): registered sales, registered rental contracts (Ejari) and the owners' association service-charge register. The calculation is described in METHOD.md.",
+  "notebook_tags": ["housing", "finance", "economics", "data visualization", "pandas"]
 }
