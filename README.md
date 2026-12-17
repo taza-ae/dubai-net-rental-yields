@@ -223,15 +223,15 @@ APA and BibTeX.
 
 ## More open data from Taza
 
-- [Dubai property rules](https://github.com/taza-ae/dubai-property-rules): purchase fees, mortgage caps, rent
-  increases, Ejari and the Golden Visa as data, each with its official source
+- [Dubai service charges vs rents](https://github.com/taza-ae/dubai-service-charges-vs-rents): how the two moved in
+  the same apartment buildings, city lines from every base year
+- [What a salary rents in Dubai](https://github.com/taza-ae/dubai-rent-and-salary): city rents of new flat leases
+  by bedrooms, set against a monthly pay
+- [Dubai's official price and rent indices](https://github.com/taza-ae/dubai-official-indices): the published home
+  price and rent indices in one tidy table
 - [Dubai home running costs](https://github.com/taza-ae/dubai-home-running-costs): DEWA tariffs, the housing and
   sewerage fees, Salik and parking as data, with Python and JavaScript libraries
-- [Dubai area names](https://github.com/taza-ae/dubai-area-names): the official spellings of each area in English and
-  Arabic, sent to one id
-- [Dubai's open property data: a field guide](https://github.com/taza-ae/dubai-open-property-data): where the official
-  registers are, what their columns mean and what to watch for
-- [All open data and tools from Taza](https://github.com/taza-ae)
+- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
 
 On the map at taza.ae: [the study behind these tables](https://taza.ae/research/dubai-net-yields-2026/) ·
 [what a service charge pays for](https://taza.ae/management/#mg-sc) ·
