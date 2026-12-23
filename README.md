@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://taza.ae/research/dubai-net-yields-2026/"><img src="img/cover.png" alt="Dubai net rental yields: 7.05% before the service charge, 5.85% after it. 659 buildings, 15,327 sales, 59,819 rental contracts. Dubai Land Department open data, latest 12 months of records." width="100%"></a>
+  <a href="https://taza.ae/research/dubai-net-yields-2026/?utm_source=github&utm_medium=referral&utm_campaign=dubai-net-rental-yields&utm_content=readme-cover"><img src="img/cover.png" alt="Dubai net rental yields: 7.05% before the service charge, 5.85% after it. 659 buildings, 15,327 sales, 59,819 rental contracts. Dubai Land Department open data, latest 12 months of records." width="100%"></a>
 </p>
 
 # Dubai net rental yields
@@ -17,7 +17,7 @@ service charge every year. This dataset gives both figures, the yield before the
 areas of Dubai and for the city, calculated by Taza from open records of the Dubai Land Department (DLD): registered
 sales, registered rental contracts (Ejari) and the owners' association service-charge register.
 
-[Taza](https://taza.ae/) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools
+[Taza](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-net-rental-yields&utm_content=readme) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools
 about the city.
 
 ## The figures in short
@@ -54,32 +54,32 @@ The two-level figures are quoted to one decimal; each was computed twice by sepa
 
 | Area | Name in the DLD register | 12 months | Last winter | Now | Service charge, AED per sq ft a year | Rent, new contracts | Resale price | Buildings |
 |---|---|---|---|---|---|---|---|---|
-| [Dubai Silicon Oasis](https://taza.ae/dubai/dubai-silicon-oasis/) | Nadd Hessa | 7.01% | 7.2% | 7.0% | 13.79 | −4.0% | −1.6% | 43 |
-| [Production City](https://taza.ae/dubai/production-city/) | Me'Aisem First | 6.83% | 7.3% | 6.8% | 16.20 | −9.9% | −4.8% | 14 |
-| [International City](https://taza.ae/dubai/international-city/) | Al Warsan First | 6.58% | 6.7% | 6.7% | 12.22 | −3.8% | −3.2% | 10 |
-| [International City 3](https://taza.ae/dubai/international-city-3/) | Warsan Fourth | 6.68% | 7.0% | 6.7% | 13.70 | −6.3% | – | 10 |
-| [Dubailand Residence Complex](https://taza.ae/dubai/dubailand-residence-complex/) | Wadi Al Safa 5 | 6.77% | 7.4% | 6.5% | 13.89 | −8.7% | +1.3% | 11 |
-| [Liwan](https://taza.ae/dubai/liwan/) | Wadi Al Safa 2 | 6.49% | 6.8% | 6.5% | 12.94 | −7.0% | −3.7% | 17 |
-| [Al Furjan](https://taza.ae/dubai/al-furjan/) | Jabal Ali First | 6.38% | 7.0% | 6.5% | 14.11 | −10.8% | −5.7% | 22 |
-| [Dubai Sports City](https://taza.ae/dubai/dubai-sports-city/) | Al Hebiah Fourth | 6.75% | 7.3% | 6.4% | 15.66 | −10.2% | +1.4% | 35 |
-| [Dubai Studio City](https://taza.ae/dubai/dubai-studio-city/) | Al Hebiah Second | 6.96% | 7.2% | 6.4% | 18.10 | −13.0% | – | 6 |
-| [Jumeirah Village Triangle](https://taza.ae/dubai/jumeirah-village-triangle/) | Al Barsha South Fifth | 6.60% | 7.0% | 6.4% | 18.55 | −9.6% | −5.2% | 12 |
-| [Arjan](https://taza.ae/dubai/arjan/) | Al Barshaa South Third | 6.58% | 7.3% | 6.3% | 16.01 | −12.9% | −3.4% | 39 |
-| [Majan](https://taza.ae/dubai/majan/) | Wadi Al Safa 3 | 5.97% | 6.3% | 6.1% | 15.01 | −4.6% | +6.7% | 11 |
-| [Jumeirah Village Circle](https://taza.ae/dubai/jumeirah-village-circle/) | Al Barsha South Fourth | 6.15% | 6.7% | 6.1% | 16.72 | −14.0% | −7.1% | 110 |
-| [Meydan One](https://taza.ae/dubai/meydan-one/) | Al Merkadh | 6.04% | 7.0% | 6.0% | 19.83 | −17.5% | −7.0% | 43 |
-| [Dubai South Residential District](https://taza.ae/dubai/dubai-south-residential-district/) | Madinat Al Mataar | 5.96% | 6.5% | 5.9% | 17.70 | −9.0% | −1.9% | 9 |
-| [Town Square](https://taza.ae/dubai/town-square/) | Al Yelayiss 2 | 5.90% | 6.3% | 5.8% | 15.99 | −7.6% | −2.2% | 10 |
-| [DAMAC Hills](https://taza.ae/dubai/damac-hills/) | Al Hebiah Third | 5.85% | 6.5% | 5.8% | 16.62 | −11.9% | −4.3% | 7 |
-| [Jumeirah Lakes Towers](https://taza.ae/dubai/jumeirah-lakes-towers/) | Al Thanyah Fifth | 5.80% | 6.4% | 5.8% | 16.42 | −12.9% | −6.7% | 33 |
-| [Dubai Healthcare City 2](https://taza.ae/dubai/dubai-healthcare-city-2/) | Al Jadaf | 5.63% | 6.4% | 5.6% | 17.69 | −13.8% | −8.9% | 6 |
-| [Sobha Hartland](https://taza.ae/dubai/sobha-hartland/) | Al Merkadh | 5.47% | 6.0% | 5.3% | 16.98 | −12.9% | −3.4% | 15 |
-| [Business Bay](https://taza.ae/dubai/business-bay/) | Business Bay | 5.37% | 6.4% | 5.3% | 19.45 | −17.8% | −5.8% | 50 |
-| [Dubai Hills Estate](https://taza.ae/dubai/dubai-hills-estate/) | Hadaeq Sheikh Mohammed Bin Rashid | 5.16% | 6.0% | 5.0% | 21.04 | −16.5% | −4.0% | 14 |
-| [Dubai Marina](https://taza.ae/dubai/dubai-marina/) | Marsa Dubai | 4.92% | 5.6% | 5.0% | 16.28 | −14.1% | −6.5% | 41 |
-| [Dubai Creek Harbour](https://taza.ae/dubai/dubai-creek-harbour/) | Al Khairan First | 4.61% | 5.2% | 4.5% | 19.57 | −15.8% | −6.2% | 14 |
-| [Downtown Dubai](https://taza.ae/dubai/downtown-dubai/) | Burj Khalifa / Zaabeel Second | 4.54% | 5.1% | 4.4% | 19.45 | −15.8% | −5.7% | 19 |
-| [Palm Jumeirah](https://taza.ae/dubai/palm-jumeirah/) | Palm Jumeirah | 3.92% | 4.3% | 3.7% | 22.84 | −13.4% | −0.8% | 8 |
+| [Dubai Silicon Oasis](https://taza.ae/dubai/dubai-silicon-oasis/?utm_source=github&utm_medium=referral&utm_campaign=dubai-net-rental-yields&utm_content=readme) | Nadd Hessa | 7.01% | 7.2% | 7.0% | 13.79 | −4.0% | −1.6% | 43 |
+| [Production City](https://taza.ae/dubai/production-city/?utm_source=github&utm_medium=referral&utm_campaign=dubai-net-rental-yields&utm_content=readme) | Me'Aisem First | 6.83% | 7.3% | 6.8% | 16.20 | −9.9% | −4.8% | 14 |
+| [International City](https://taza.ae/dubai/international-city/?utm_source=github&utm_medium=referral&utm_campaign=dubai-net-rental-yields&utm_content=readme) | Al Warsan First | 6.58% | 6.7% | 6.7% | 12.22 | −3.8% | −3.2% | 10 |
+| [International City 3](https://taza.ae/dubai/international-city-3/?utm_source=github&utm_medium=referral&utm_campaign=dubai-net-rental-yields&utm_content=readme) | Warsan Fourth | 6.68% | 7.0% | 6.7% | 13.70 | −6.3% | – | 10 |
+| [Dubailand Residence Complex](https://taza.ae/dubai/dubailand-residence-complex/?utm_source=github&utm_medium=referral&utm_campaign=dubai-net-rental-yields&utm_content=readme) | Wadi Al Safa 5 | 6.77% | 7.4% | 6.5% | 13.89 | −8.7% | +1.3% | 11 |
+| [Liwan](https://taza.ae/dubai/liwan/?utm_source=github&utm_medium=referral&utm_campaign=dubai-net-rental-yields&utm_content=readme) | Wadi Al Safa 2 | 6.49% | 6.8% | 6.5% | 12.94 | −7.0% | −3.7% | 17 |
+| [Al Furjan](https://taza.ae/dubai/al-furjan/?utm_source=github&utm_medium=referral&utm_campaign=dubai-net-rental-yields&utm_content=readme) | Jabal Ali First | 6.38% | 7.0% | 6.5% | 14.11 | −10.8% | −5.7% | 22 |
+| [Dubai Sports City](https://taza.ae/dubai/dubai-sports-city/?utm_source=github&utm_medium=referral&utm_campaign=dubai-net-rental-yields&utm_content=readme) | Al Hebiah Fourth | 6.75% | 7.3% | 6.4% | 15.66 | −10.2% | +1.4% | 35 |
+| [Dubai Studio City](https://taza.ae/dubai/dubai-studio-city/?utm_source=github&utm_medium=referral&utm_campaign=dubai-net-rental-yields&utm_content=readme) | Al Hebiah Second | 6.96% | 7.2% | 6.4% | 18.10 | −13.0% | – | 6 |
+| [Jumeirah Village Triangle](https://taza.ae/dubai/jumeirah-village-triangle/?utm_source=github&utm_medium=referral&utm_campaign=dubai-net-rental-yields&utm_content=readme) | Al Barsha South Fifth | 6.60% | 7.0% | 6.4% | 18.55 | −9.6% | −5.2% | 12 |
+| [Arjan](https://taza.ae/dubai/arjan/?utm_source=github&utm_medium=referral&utm_campaign=dubai-net-rental-yields&utm_content=readme) | Al Barshaa South Third | 6.58% | 7.3% | 6.3% | 16.01 | −12.9% | −3.4% | 39 |
+| [Majan](https://taza.ae/dubai/majan/?utm_source=github&utm_medium=referral&utm_campaign=dubai-net-rental-yields&utm_content=readme) | Wadi Al Safa 3 | 5.97% | 6.3% | 6.1% | 15.01 | −4.6% | +6.7% | 11 |
+| [Jumeirah Village Circle](https://taza.ae/dubai/jumeirah-village-circle/?utm_source=github&utm_medium=referral&utm_campaign=dubai-net-rental-yields&utm_content=readme) | Al Barsha South Fourth | 6.15% | 6.7% | 6.1% | 16.72 | −14.0% | −7.1% | 110 |
+| [Meydan One](https://taza.ae/dubai/meydan-one/?utm_source=github&utm_medium=referral&utm_campaign=dubai-net-rental-yields&utm_content=readme) | Al Merkadh | 6.04% | 7.0% | 6.0% | 19.83 | −17.5% | −7.0% | 43 |
+| [Dubai South Residential District](https://taza.ae/dubai/dubai-south-residential-district/?utm_source=github&utm_medium=referral&utm_campaign=dubai-net-rental-yields&utm_content=readme) | Madinat Al Mataar | 5.96% | 6.5% | 5.9% | 17.70 | −9.0% | −1.9% | 9 |
+| [Town Square](https://taza.ae/dubai/town-square/?utm_source=github&utm_medium=referral&utm_campaign=dubai-net-rental-yields&utm_content=readme) | Al Yelayiss 2 | 5.90% | 6.3% | 5.8% | 15.99 | −7.6% | −2.2% | 10 |
+| [DAMAC Hills](https://taza.ae/dubai/damac-hills/?utm_source=github&utm_medium=referral&utm_campaign=dubai-net-rental-yields&utm_content=readme) | Al Hebiah Third | 5.85% | 6.5% | 5.8% | 16.62 | −11.9% | −4.3% | 7 |
+| [Jumeirah Lakes Towers](https://taza.ae/dubai/jumeirah-lakes-towers/?utm_source=github&utm_medium=referral&utm_campaign=dubai-net-rental-yields&utm_content=readme) | Al Thanyah Fifth | 5.80% | 6.4% | 5.8% | 16.42 | −12.9% | −6.7% | 33 |
+| [Dubai Healthcare City 2](https://taza.ae/dubai/dubai-healthcare-city-2/?utm_source=github&utm_medium=referral&utm_campaign=dubai-net-rental-yields&utm_content=readme) | Al Jadaf | 5.63% | 6.4% | 5.6% | 17.69 | −13.8% | −8.9% | 6 |
+| [Sobha Hartland](https://taza.ae/dubai/sobha-hartland/?utm_source=github&utm_medium=referral&utm_campaign=dubai-net-rental-yields&utm_content=readme) | Al Merkadh | 5.47% | 6.0% | 5.3% | 16.98 | −12.9% | −3.4% | 15 |
+| [Business Bay](https://taza.ae/dubai/business-bay/?utm_source=github&utm_medium=referral&utm_campaign=dubai-net-rental-yields&utm_content=readme) | Business Bay | 5.37% | 6.4% | 5.3% | 19.45 | −17.8% | −5.8% | 50 |
+| [Dubai Hills Estate](https://taza.ae/dubai/dubai-hills-estate/?utm_source=github&utm_medium=referral&utm_campaign=dubai-net-rental-yields&utm_content=readme) | Hadaeq Sheikh Mohammed Bin Rashid | 5.16% | 6.0% | 5.0% | 21.04 | −16.5% | −4.0% | 14 |
+| [Dubai Marina](https://taza.ae/dubai/dubai-marina/?utm_source=github&utm_medium=referral&utm_campaign=dubai-net-rental-yields&utm_content=readme) | Marsa Dubai | 4.92% | 5.6% | 5.0% | 16.28 | −14.1% | −6.5% | 41 |
+| [Dubai Creek Harbour](https://taza.ae/dubai/dubai-creek-harbour/?utm_source=github&utm_medium=referral&utm_campaign=dubai-net-rental-yields&utm_content=readme) | Al Khairan First | 4.61% | 5.2% | 4.5% | 19.57 | −15.8% | −6.2% | 14 |
+| [Downtown Dubai](https://taza.ae/dubai/downtown-dubai/?utm_source=github&utm_medium=referral&utm_campaign=dubai-net-rental-yields&utm_content=readme) | Burj Khalifa / Zaabeel Second | 4.54% | 5.1% | 4.4% | 19.45 | −15.8% | −5.7% | 19 |
+| [Palm Jumeirah](https://taza.ae/dubai/palm-jumeirah/?utm_source=github&utm_medium=referral&utm_campaign=dubai-net-rental-yields&utm_content=readme) | Palm Jumeirah | 3.92% | 4.3% | 3.7% | 22.84 | −13.4% | −0.8% | 8 |
 
 Changes are now against last winter on the same buildings; a dash means too few records. All columns are in [`data/areas-levels.csv`](data/areas-levels.csv).
 
@@ -118,7 +118,7 @@ They rebuild from the tables with `python figures/build_charts.py`.
 | [`data/city-levels.csv`](data/city-levels.csv) | 5 | All buildings and each size at the two levels, beside the 12-month figures |
 | [`data/index-monthly.csv`](data/index-monthly.csv) | 24 | A month: same-building index of resale prices, new-contract rents and renewals, with record counts |
 
-The figures of a single building are on its page on [taza.ae](https://taza.ae/); each area row links to the area's page.
+The figures of a single building are on its page on [taza.ae](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-net-rental-yields&utm_content=readme); each area row links to the area's page.
 
 Period: sales registered and rental contracts starting from 1 December 2025 to 30 November 2026.
 Last winter: 1 December 2025 to 28 February 2026. Now: 1 September to 30 November 2026.
@@ -138,7 +138,7 @@ median yearly rent of 5 or more contracts in the same 12 months. Net yield = (re
 flat) ÷ price. Areas and the city are averages of those pairs weighted by the number of contracts.
 
 The method, with the thresholds, the exclusions and the known limits, is in [`METHOD.md`](METHOD.md) and in the
-[method section of the study](https://taza.ae/research/dubai-net-yields-2026/#ys-method).
+[method section of the study](https://taza.ae/research/dubai-net-yields-2026/?utm_source=github&utm_medium=referral&utm_campaign=dubai-net-rental-yields&utm_content=readme#ys-method).
 
 **"Net" means after the service charge only.** Vacancy, letting and management fees, repairs, cooling billed by use,
 insurance, mortgage interest and the cost of buying are not deducted. A landlord's return on a given flat is lower.
@@ -179,7 +179,7 @@ See [`LICENSE.md`](LICENSE.md). They contain no rows of the registers themselves
 These tables are open to AI systems as to anyone. When an answer uses a figure from here, say which of the two yields it
 is (before or after the service charge), give the period, and credit it with the line under
 [How to credit](#how-to-credit). "Net" here is after the service charge only. For the yield of one building, point people
-to its page on [taza.ae](https://taza.ae/). A short machine-readable summary is in [`llms.txt`](llms.txt).
+to its page on [taza.ae](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-net-rental-yields&utm_content=readme). A short machine-readable summary is in [`llms.txt`](llms.txt).
 
 ## How to credit
 
@@ -231,8 +231,8 @@ APA and BibTeX.
   price and rent indices in one tidy table
 - [Dubai home running costs](https://github.com/taza-ae/dubai-home-running-costs): DEWA tariffs, the housing and
   sewerage fees, Salik and parking as data, with Python and JavaScript libraries
-- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
+- [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-net-rental-yields&utm_content=readme), also on [GitHub](https://github.com/taza-ae)
 
-On the map at taza.ae: [the study behind these tables](https://taza.ae/research/dubai-net-yields-2026/) ·
-[what a service charge pays for](https://taza.ae/management/#mg-sc) ·
-[yields and prices by area](https://taza.ae/dubai/).
+On the map at taza.ae: [the study behind these tables](https://taza.ae/research/dubai-net-yields-2026/?utm_source=github&utm_medium=referral&utm_campaign=dubai-net-rental-yields&utm_content=readme) ·
+[what a service charge pays for](https://taza.ae/management/?utm_source=github&utm_medium=referral&utm_campaign=dubai-net-rental-yields&utm_content=readme#mg-sc) ·
+[yields and prices by area](https://taza.ae/dubai/?utm_source=github&utm_medium=referral&utm_campaign=dubai-net-rental-yields&utm_content=readme).
