@@ -6,7 +6,10 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25164676.svg)](https://doi.org/10.5281/zenodo.25164676)
 
-Open tables behind the Taza study **"Dubai net rental yields: what is left after the service charge"**. The tables cover the latest 12 months of records and are updated regularly; the period of the current edition is stated under [What is in the tables](#what-is-in-the-tables).
+Gross and net rental yield of apartments in Dubai, for the city and 26 areas, from registered sales and rental contracts of
+the Dubai Land Department. For buyers, landlords, analysts and journalists who need the yield after the service charge and
+not only before it. These are the open tables of the Taza study **"Dubai net rental yields: what is left after the service
+charge"**; the period of the current edition is stated under [What is in the tables](#what-is-in-the-tables).
 
 **[Read the study](https://taza.ae/research/dubai-net-yields-2026/)** · **[Open the map of Dubai homes](https://taza.ae/)** · [areas.csv](data/areas.csv) · [city.csv](data/city.csv) · [areas-levels.csv](data/areas-levels.csv) · [Method](METHOD.md) · [Data dictionary](DATA-DICTIONARY.md) · [How to cite](#how-to-cite)
 
