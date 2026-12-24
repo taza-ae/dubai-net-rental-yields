@@ -23,13 +23,15 @@ import pandas as pd
 
 pd.set_option("display.width", 160)
 
+RELEASE = "v1.0.3"  # the GitHub release this edition was built from
+
 
 def table(name):
     """Find a CSV of the dataset on Kaggle; elsewhere read it from GitHub."""
     hits = glob.glob(f"/kaggle/input/**/{name}", recursive=True)
     if hits:
         return pd.read_csv(hits[0])
-    return pd.read_csv(f"https://raw.githubusercontent.com/taza-ae/dubai-net-rental-yields/main/data/{name}")
+    return pd.read_csv(f"https://raw.githubusercontent.com/taza-ae/dubai-net-rental-yields/{RELEASE}/data/{name}")
 
 
 city = table("city.csv")
