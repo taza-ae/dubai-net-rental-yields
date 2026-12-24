@@ -2,10 +2,10 @@
 """Checks on the published tables. Standard library only, no network: python3 tools/check.py
 
 - the tables agree with themselves: net yield is gross yield minus the service charge drag, ranks follow the
-  yields, the smallest service charge is not above the median, months run without a gap;
+  yields, the service charge quarters and median are in order, months run without a gap;
 - the tables agree with each other: the city figures and the area figures are the same in the "levels" files;
 - the README states the city gross and net yield that data/city.csv holds;
-- no table has a column that names a building, a project or a person.
+- no table has a column that names a building, a project or a person, or gives the lowest or highest building.
 """
 import csv
 import os
@@ -13,7 +13,7 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-FORBIDDEN = re.compile(r"(building|project|developer|owner|tenant|landlord|person)_?(name|id|number|no)\b", re.I)
+FORBIDDEN = re.compile(r"building_net_(min|max)|service_charge_(min|max)|(building|project|developer|owner|tenant|landlord|person)_?(name|id|number|no)\b", re.I)
 errors = []
 
 
@@ -50,9 +50,9 @@ for rank, key in (("rank_net", "net_yield_pct"), ("rank_gross", "gross_yield_pct
     if any(float(a[key]) < float(b[key]) for a, b in zip(order, order[1:])):
         errors.append("areas.csv: %s does not follow %s" % (rank, key))
 for r in areas:
-    low, mid, high = (float(r["service_charge_%s_aed_sqft" % k]) for k in ("min", "median", "max"))
+    low, mid, high = (float(r["service_charge_%s_aed_sqft" % k]) for k in ("p25", "median", "p75"))
     if not low <= mid <= high:
-        errors.append("areas.csv: %s: service charge min, median and max are out of order" % r["area"])
+        errors.append("areas.csv: %s: service charge quarter, median and three quarters are out of order" % r["area"])
     other = area_levels.get(r["area"])
     if other is None:
         errors.append("areas-levels.csv has no row for %s" % r["area"])

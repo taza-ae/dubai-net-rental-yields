@@ -23,7 +23,7 @@ import pandas as pd
 
 pd.set_option("display.width", 160)
 
-RELEASE = "v1.0.3"  # the GitHub release this edition was built from
+RELEASE = "v1.0.4"  # the GitHub release this edition was built from
 
 
 def table(name):
@@ -115,7 +115,7 @@ plt.show()
 # ## Ideas to try
 #
 # - Join these areas to other Dubai data by name with [dubai-area-names](https://github.com/taza-ae/dubai-area-names).
-# - Compare the spread inside an area (`building_net_min_pct` … `building_net_max_pct`): the building matters more than the area.
+# - Compare the spread inside an area (`building_net_p25_pct` to `building_net_p75_pct`): the building matters more than the area.
 # - Look up any single building's yield, price and rent on [taza.ae](https://taza.ae/).
 #
 # **Credit:** Source: Taza (https://taza.ae), dubai-net-rental-yields. Records: Dubai Land Department open data. Licence: CC BY 4.0.

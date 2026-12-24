@@ -43,10 +43,10 @@ taza.ae, not the administrative areas of the register.
 | `service_charge_drag_points` | Gross minus net, percentage points |
 | `service_charge_share_of_rent_pct` | Service charge ÷ rent, weighted |
 | `service_charge_median_aed_sqft` | Median service charge among the area's buildings, AED per sq ft a year |
-| `service_charge_min_aed_sqft`, `service_charge_max_aed_sqft` | Lowest and highest building charge in the area |
+| `service_charge_p25_aed_sqft`, `service_charge_p75_aed_sqft` | The middle half of the area's buildings: a quarter pay less than the first figure, a quarter more than the second |
 | `price_aed_sqft`, `rent_aed_sqft` | Weighted price and yearly rent per sq ft |
 | `buildings`, `building_size_pairs`, `sales`, `rental_contracts` | Sample behind the row |
-| `building_net_min_pct`, `building_net_p25_pct`, `building_net_median_pct`, `building_net_p75_pct`, `building_net_max_pct` | Spread of net yield among the area's buildings |
+| `building_net_p25_pct`, `building_net_median_pct`, `building_net_p75_pct` | Spread of net yield among the area's buildings |
 | `period` | Period of the records |
 | `taza_url` | The area's page on taza.ae |
 

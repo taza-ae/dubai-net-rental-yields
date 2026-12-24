@@ -4,6 +4,15 @@ An edition is named after the month it is published in (2026.12) and covers 12 m
 changed afterwards. A release has a number (v1.0.3) and is what GitHub, Zenodo, Hugging Face and Kaggle carry. The figures of all
 releases below are the figures of edition 2026.12; the tag `2026.12` marks its first day, before the two-level tables.
 
+## 2026.12 (v1.0.4), 24 December 2026
+
+`data/areas.csv` no longer gives the lowest and the highest building of an area, since each of those was the figure of one
+building. No yield, rank, price or rent changed.
+
+- `service_charge_min_aed_sqft` and `service_charge_max_aed_sqft` are replaced by `service_charge_p25_aed_sqft` and
+  `service_charge_p75_aed_sqft`, the middle half of the area's buildings, as in `data/areas-levels.csv`.
+- `building_net_min_pct` and `building_net_max_pct` are gone; the quarters and the median stay.
+
 ## 2026.12 (v1.0.3), 24 December 2026
 
 No change in the figures.
