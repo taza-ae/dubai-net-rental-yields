@@ -79,8 +79,8 @@ A starter notebook with charts is in the **Code** tab. Outside Kaggle:
 | Owners' association service charges | Dubai Land Department | [Dubai Data portal](https://data.dubai/en/l/466633) |
 | Projects, buildings, units (finished or not) | Dubai Land Department | Dubai Data portal |
 
-Rent and price are matched inside one finished building for one bedroom size (5 or more sales and 5 or more rental
-contracts in the same 12 months). Areas and the city are averages of those pairs weighted by the number of contracts.
+Rent and price are matched inside one finished building for one bedroom size (medians of the sales and of the
+rental contracts of the same 12 months). Areas and the city are averages of those pairs weighted by the number of contracts.
 The file dates of each edition are in `CHANGELOG.md` and `METHOD.md`. The tables hold **derived aggregates by area and
 for the city only, and no rows of the registers**. A plain field guide to the DLD files themselves:
 [dubai-open-property-data](https://github.com/taza-ae/dubai-open-property-data).

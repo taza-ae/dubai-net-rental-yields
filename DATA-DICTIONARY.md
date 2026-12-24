@@ -6,7 +6,7 @@ value. Money is in UAE dirhams (AED), areas in square feet, yields in percent a 
 
 Words used below:
 
-- **pair**: one finished building and one bedroom size, with 5 or more sales and 5 or more rental contracts in the period.
+- **pair**: one finished building and one bedroom size with enough sales and rental contracts in the period for a median.
 - **gross yield**: median yearly rent ÷ median price of the pair.
 - **net yield**: (rent − service charge per sq ft × size of the flat) ÷ price. After the service charge only.
 - **weighted**: averaged over pairs, each pair weighted by the number of rental contracts behind its rent.
@@ -76,7 +76,7 @@ as `areas-levels.csv`, `city-levels.csv` and `index-monthly.csv`, beside the 12-
 | `sc_share_before`, `sc_share_now` | Service charge as a share of the rent |
 | `years_before`, `years_now` | Price divided by a year's gross rent |
 | `sc_aed_sqft_median`, `sc_aed_sqft_p25`, `sc_aed_sqft_p75` | Registered service charge, AED per sq ft a year: the middle building of the area and the middle half |
-| `tenant_pairs` | Building-and-size pairs with 5+ new contracts and 5+ renewals in both periods (shown from 10 pairs) |
+| `tenant_pairs` | Building-and-size pairs with enough new contracts and enough renewals in both periods to compare |
 | `new_cheaper_share_before`, `new_cheaper_share_now` | Share of those pairs where the median new contract is below the median renewal |
 | `new_vs_renewal_gap_pct_before`, `new_vs_renewal_gap_pct_now`, `new_vs_renewal_gap_aed_now` | Median gap, new contract against renewal |
 | `buildings`, `pairs` | Buildings and building-and-size pairs behind the yields |

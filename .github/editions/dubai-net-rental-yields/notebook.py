@@ -23,7 +23,7 @@ import pandas as pd
 
 pd.set_option("display.width", 160)
 
-RELEASE = "v1.0.4"  # the GitHub release this edition was built from
+RELEASE = "v1.0.5"  # the GitHub release this edition was built from
 
 
 def table(name):

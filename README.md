@@ -37,7 +37,7 @@ about the city.
 - The service charge takes **1.20 percentage points** of yield, or **16.4% of the rent**.
 - **375** of the 659 buildings yield 7% or more before the charge and **87** after it.
 - After the charge, Dubai Silicon Oasis is highest (7.01%) and Palm Jumeirah lowest (3.92%).
-- The building matters more than the area: in Jumeirah Village Circle, 110 buildings range from 4.43% to 8.07%.
+- The building matters more than the area: in Jumeirah Village Circle, the middle half of 110 buildings lies between 5.69% and 6.75%.
 
 ## Last winter and now
 
@@ -136,11 +136,11 @@ areas[["area", "gross_yield_pct", "net_yield_pct", "buildings"]].head()
 
 ## How the figures are made
 
-Rent and price are matched inside one finished building for one bedroom size: the median price of 5 or more sales and the
-median yearly rent of 5 or more contracts in the same 12 months. Net yield = (rent − service charge per sq ft × size of the
+Rent and price are matched inside one finished building for one bedroom size: the median price of its sales and the
+median yearly rent of its contracts in the same 12 months. Net yield = (rent − service charge per sq ft × size of the
 flat) ÷ price. Areas and the city are averages of those pairs weighted by the number of contracts.
 
-The method, with the thresholds, the exclusions and the known limits, is in [`METHOD.md`](METHOD.md) and in the
+The method, with what is left out and the known limits, is in [`METHOD.md`](METHOD.md) and in the
 [method section of the study](https://taza.ae/research/dubai-net-yields-2026/?utm_source=github&utm_medium=referral&utm_campaign=dubai-net-rental-yields&utm_content=readme#ys-method).
 
 **"Net" means after the service charge only.** Vacancy, letting and management fees, repairs, cooling billed by use,

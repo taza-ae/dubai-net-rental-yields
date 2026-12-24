@@ -26,7 +26,7 @@
    "sc_share_now": "Service charge as a share of the rent, now (Sep to Nov 2026)",
    "years_before": "Price divided by one year of gross rent, last winter (Dec 2025 to Feb 2026)",
    "years_now": "Price divided by one year of gross rent, now (Sep to Nov 2026)",
-   "tenant_pairs": "Building-and-size pairs with 5 or more new contracts and 5 or more renewals in both periods",
+   "tenant_pairs": "Building-and-size pairs with enough new contracts and enough renewals in both periods to compare",
    "new_cheaper_share_before": "Share of building-and-size pairs where the median new contract is below the median renewal, last winter (Dec 2025 to Feb 2026)",
    "new_cheaper_share_now": "Share of building-and-size pairs where the median new contract is below the median renewal, now (Sep to Nov 2026)",
    "new_vs_renewal_gap_pct_before": "Median gap between a new contract and a renewal, percent, last winter (Dec 2025 to Feb 2026)",

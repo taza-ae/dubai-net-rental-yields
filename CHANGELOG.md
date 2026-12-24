@@ -4,6 +4,15 @@ An edition is named after the month it is published in (2026.12) and covers 12 m
 changed afterwards. A release has a number (v1.0.3) and is what GitHub, Zenodo, Hugging Face and Kaggle carry. The figures of all
 releases below are the figures of edition 2026.12; the tag `2026.12` marks its first day, before the two-level tables.
 
+## 2026.12 (v1.0.5), 24 December 2026
+
+No change in the tables.
+
+- `METHOD.md` is shorter: it describes the method in general terms. Sources, definitions, what "net" means, what is left out,
+  the period and the known limits stay.
+- The README gives the spread of buildings inside Jumeirah Village Circle as the middle half instead of the lowest and highest one.
+- The data dictionary and the edition cards use the same wording as the method.
+
 ## 2026.12 (v1.0.4), 24 December 2026
 
 `data/areas.csv` no longer gives the lowest and the highest building of an area, since each of those was the figure of one
