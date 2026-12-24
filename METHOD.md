@@ -62,8 +62,8 @@ Buildings not finished have no yield.
 **Service charge.** For each building, the latest budget year in the DLD register: the sum of all Residential budget lines per sq ft a
 year, minus the line "Income". Lines for unit air conditioning are kept apart (they are billed by use, and the building tables keep them in their
 own column); parking, meter installation and storage units are lump sums and are left out. This rule gives the same figure as the DLD
-Service Charge Index for 11 of 11 buildings read by hand. The register has no project number of its own. Part of its entries carry a
-project id that leads to one through the DLD `projects` file; this study ties every entry to a building by its name and community; where the towers of one project have different charges, the middle one is used and the
+Service Charge Index for 11 of 11 buildings read by hand. The register has no project number of its own.
+This study ties every entry to a building by its name and community; where the towers of one project have different charges, the middle one is used and the
 lowest and highest are given beside it. The charge used for a building is shown on that building's page on
 taza.ae, where it can be checked against the index.
 
@@ -106,8 +106,8 @@ The gross yield of the study (7.05%) is for the 1,131 pairs with a service charg
 This repository holds the city and area tables. Figures of single buildings are on their pages on https://taza.ae/.
 
 Take the three DLD tables of section 1, apply section 3 per project number and bedroom size, then section 4 and section 5.
-A plain recount of that kind, joining the service charge by the register's project number (which exists for about a quarter of
-the buildings) and skipping the block-deal and outlier rules, lands near the study's figures and not exactly on them: on the same
+A plain recount of that kind, with a simpler join of the service charge that covers about a quarter of
+the buildings and skipping the block-deal and outlier rules, lands near the study's figures and not exactly on them: on the same
 building and size the gross yields differ by a median of 0.00 points and the net yields by 0.02 points. The join of the service
 charge to a building is by name and community, and that list is not part of this repository; the charge used for a building is shown
 on its page on taza.ae.
