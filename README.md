@@ -20,8 +20,7 @@ service charge every year. This dataset gives both figures, the yield before the
 areas of Dubai and for the city, calculated by Taza from open records of the Dubai Land Department (DLD): registered
 sales, registered rental contracts (Ejari) and the owners' association service-charge register.
 
-[Taza](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-net-rental-yields&utm_content=readme) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools
-about the city.
+[Taza](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-net-rental-yields&utm_content=readme): the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.
 
 ## The figures in short
 
@@ -223,6 +222,12 @@ APA and BibTeX.
 - Editions and corrections are listed in [`CHANGELOG.md`](CHANGELOG.md).
 - The same figures as a board, one card per area: [Dubai rental yields by area](https://github.com/users/taza-ae/projects/3).
 - Questions and corrections: [open an issue](https://github.com/taza-ae/dubai-net-rental-yields/issues/new/choose) or write to info@taza.ae
+
+## About Taza
+
+Taza built the best map of Dubai property in the world: open, free, with an AI chat, on every sale and lease registered in Dubai. **[Open the map](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-net-rental-yields&utm_content=about)**
+
+Nobody knows Dubai property better. We find the right home, buy it with you, handle payment, mortgage and visas, then furnish, let and manage it. Thousands of clients since 2019. **[What we do for you](https://taza.ae/about/?utm_source=github&utm_medium=referral&utm_campaign=dubai-net-rental-yields&utm_content=about)**
 
 ## More open data from Taza
 
