@@ -8,7 +8,7 @@
 # - **Gross yield** = a year's rent ÷ price, inside one building and one bedroom size.
 # - **Net yield** = (rent − service charge) ÷ price. After the service charge only; vacancy, fees and repairs are not deducted.
 #
-# [Taza](https://taza.ae/) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+# [Taza](https://taza.ae/): the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.
 #
 # Study: [taza.ae/research/dubai-net-yields-2026](https://taza.ae/research/dubai-net-yields-2026/) ·
 # GitHub: [taza-ae/dubai-net-rental-yields](https://github.com/taza-ae/dubai-net-rental-yields) ·
