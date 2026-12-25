@@ -1,0 +1,54 @@
+"@context":
+  - "https://w3id.org/kim/amb/context.jsonld"
+  - "@language": "en"
+type:
+  - "LearningResource"
+  - "Dataset"
+id: "https://taza.ae/research/dubai-net-yields-2026/"
+name: "Dubai Net Rental Yields by Area: Open Housing Economics Dataset (DLD & Ejari)"
+description: >-
+  Open educational housing-economics dataset reporting gross and net apartment rental
+  yields across Dubai areas after statutory building service charges. Derived from
+  public Dubai Land Department (DLD) sales, Ejari rental registrations, and Mollak
+  service-charge records with full methodology, data dictionary, and chart scripts.
+inLanguage:
+  - "en"
+keywords:
+  - "Real Estate Economics"
+  - "Housing Market"
+  - "Rental Yield"
+  - "Service Charges"
+  - "Urban Economics"
+  - "Dubai"
+  - "Open Data"
+about:
+  - id: "https://w3id.org/kim/hochschulfaechersystematik/n030"
+    prefLabel:
+      en: "Economics"
+      de: "Wirtschaftswissenschaften"
+learningResourceType:
+  - id: "https://w3id.org/kim/hcrt/data"
+    prefLabel:
+      en: "Data"
+      de: "Daten"
+  - id: "https://w3id.org/kim/hcrt/case_study"
+    prefLabel:
+      en: "Case Study"
+      de: "Fallstudie"
+creator:
+  - type: "Organization"
+    name: "Taza"
+    id: "https://taza.ae/"
+publisher:
+  - type: "Organization"
+    name: "Taza Open Data"
+    id: "https://taza.ae/open-data/"
+license:
+  id: "https://creativecommons.org/licenses/by/4.0/"
+isAccessibleForFree: true
+creativeWorkStatus: "Published"
+datePublished: "2026-12-24"
+image: "https://raw.githubusercontent.com/taza-ae/dubai-net-rental-yields/main/img/cover.png"
+sameAs:
+  - "https://github.com/taza-ae/dubai-net-rental-yields"
+  - "https://doi.org/10.5281/zenodo.25164676"
