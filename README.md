@@ -11,7 +11,7 @@ the Dubai Land Department. For buyers, landlords, analysts and journalists who n
 not only before it. These are the open tables of the Taza study **"Dubai net rental yields: what is left after the service
 charge"**; the period of the current edition is stated under [What is in the tables](#what-is-in-the-tables).
 
-**[Read the study](https://taza.ae/research/dubai-net-yields-2026/)** · **[Open the map of Dubai homes](https://taza.ae/)** · [areas.csv](data/areas.csv) · [city.csv](data/city.csv) · [areas-levels.csv](data/areas-levels.csv) · [Method](METHOD.md) · [Data dictionary](DATA-DICTIONARY.md) · [How to cite](#how-to-cite)
+**[Read the study](https://taza.ae/research/dubai-net-yields-2026/?utm_source=github&utm_medium=referral&utm_campaign=dubai-net-rental-yields&utm_content=readme-study)** · **[Compare buildings on the Dubai map](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-net-rental-yields&utm_content=readme-map)** · [areas.csv](data/areas.csv) · [city.csv](data/city.csv) · [areas-levels.csv](data/areas-levels.csv) · [Method](METHOD.md) · [Data dictionary](DATA-DICTIONARY.md) · [How to cite](#how-to-cite)
 
 **Also on:** [Zenodo](https://doi.org/10.5281/zenodo.25164676) · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-net-rental-yields) · [Kaggle](https://www.kaggle.com/datasets/tazaae/dubai-net-rental-yields) · [starter notebook](https://www.kaggle.com/code/tazaae/dubai-rental-yields-starter-notebook)
 
